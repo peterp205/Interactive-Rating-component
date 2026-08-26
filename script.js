@@ -2,7 +2,7 @@ const form = document.querySelector('.ratings');
 const rate = document.querySelector('.rate');
 const ratingNumbers = document.querySelectorAll('.rating-button');
 const submit = document.querySelector('#submit');
-const thankyou = document.querySelector('#thankyou');
+const thankyou = document.querySelector('.thankyou');
 const selectedRating = document.querySelector('#selected-rating');
 
 form.addEventListener('submit', (e) => {
